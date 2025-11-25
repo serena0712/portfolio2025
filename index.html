@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<!-- saved from url=(0023)http://www.nisumo.shop/ -->
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>車の紹介 - 車のウェブサイト</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        function showPage(pageId) {
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.style.display = 'none');
+            document.getElementById(pageId).style.display = 'block';
+        }
+
+        window.onload = function() {
+            showPage('home');
+        };
+    </script>
+</head>
+<body>
+    <header>
+        <h1>車の紹介</h1>
+        <nav>
+            <button onclick="showPage('home')">ホーム</button>
+            <button onclick="showPage('models')">車種一覧</button>
+            <button onclick="showPage('details')">詳細</button>
+            <button onclick="showPage('contact')">お問い合わせ</button>
+        </nav>
+    </header>
+    <main>
+        <!-- ホームページ -->
+        <section id="home" class="page">
+            <h2>ようこそ！</h2>
+            <p>セレナの魅力をご紹介します。家族でのドライブを快適にする最適な選択です。</p>
+            <img src="../img_25ba2c30e209f0e66adb66ff3a68f520193544.jpg" alt="セレナのメインバナー画像" class="banner">
+</section>
+
+        <!-- 車種一覧ページ -->
+        <section id="models" class="page">
+            <h2>車種一覧</h2>
+            <div class="car-list">
+                <div class="car-item">
+                    <img src="../ダウンロード (1).jpg" alt="セレナ">
+                    <p>セレナ - <button onclick="showPage('details')">詳細を見る</button></p>
+                </div>
+            </div>
+        </section>
+		<div class="car-list">
+    <!-- 既存の車種 -->
+    <div class="car-item">
+        <h3>トヨタ カローラ</h3>
+        <p>信頼性と経済性で人気の高い車です。￥202.9万円</p>
+		<img src="image/big_20191007204642000000.jpeg">
+    </div>
+    <div class="car-item">
+        <h3>シビックtypeR</h3>
+        <p>高性能ハッチバックで、軽量ボディと2.0L VTECターボエンジンを搭載し、優れた加速性能とハンドリングを誇ります。FF（前輪駆動）のスポーツカーとして世界的に評価され、サーキットでも日常走行でも楽しめるモデルです。¥499万7300円</p>
+		<img src="image/main.jpg">
+    </div>    
+    <!-- 詳細ページ -->
+        <section id="details" class="page"><li>
+            <h2>セレナの詳細</h2>
+            <p>セレナは広い室内空間を持ち、燃費性能に優れたファミリーミニバンです。値段￥298.5万、燃費約10.6km/L</p>
+            <img src="../スクリーンショット 2024-12-17 161846.png" width="50px" height="50px" alt="セレナの詳細画像" class="detail-image">              
+</section>
+        <!-- お問い合わせページ -->
+        <section id="contact" class="page">
+            <h2>お問い合わせ</h2>
+            <form action="/submit" method="post">
+                <label for="name">お名前:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+                <label for="email">メールアドレス:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+                <label for="message">お問い合わせ内容:</label><br>
+                <textarea id="message" name="message" rows="5" required></textarea><br><br>
+                <button type="submit">送信</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 車の紹介、2024</p>
+    </footer>
+</body>
+</html>
+
+
+
+
